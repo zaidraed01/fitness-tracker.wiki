@@ -21,3 +21,16 @@ Navigation within
 1. Information presented on the platform, including fitness statistics, exercise instructions, and goal tracking, shall be presented in a clear and concise manner to facilitate user comprehension.
 1. The platform shall adhere to accessibility standards, providing features such as alt text for images, keyboard navigation options, and compatibility with assistive technologies to ensure inclusivity for users with disabilities.
 
+#Constraints 
+1. Development must align with the rules and agenda of WHO (World Health Organization).
+2. Compatibility with mobile oprating systems.
+3. Development should be exected within time and budget. 
+
+#Actors/Roles
+-The developer 
+-System 
+-Users
+
+#Assumptions 
+1. Target audience would be categorized into age groups, fitness goals and physical activity. 
+2. Target audience should be familiar with the simple usage of mobile applications. 
