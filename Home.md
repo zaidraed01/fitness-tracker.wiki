@@ -27,9 +27,8 @@ Navigation within
 3. Development should be exected within time and budget. 
 
 # Actors/Roles
--The developer 
--System 
--Users
+* System (Tracker): The tracker tracks and documents the user's progress, the tracker could give out some exercises and meal plans recommendations.
+* Users: The user follows a fitness goal depending on their age, health condition and fitness goal. 
 
 # Assumptions 
 1. Target audience would be categorized into age groups, fitness goals and physical activity. 
