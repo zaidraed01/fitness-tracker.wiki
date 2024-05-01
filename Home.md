@@ -1,1 +1,1 @@
-.
+This is a home page, an empty page.
