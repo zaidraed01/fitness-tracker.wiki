@@ -1,1 +1,1 @@
-User Manual in the making 😉
+Installation Manual in the making 😉
