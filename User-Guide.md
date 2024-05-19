@@ -1,1 +1,1 @@
-Installation Manual in the making 😉
+[A protoype of our app :)](https://app.uizard.io/p/7fada988)
