@@ -10,6 +10,8 @@
 # Sequence Diagram
 ![Sequence Diagram](https://github.com/zaidraed01/fitness-tracker/commit/53a394a5f53e4e146118dcb7434ef2ae092f9d76)
 
+# Componenet Diagram
+
 # Wireframe 
 
 # A prototype of our interfaces 
