@@ -8,7 +8,7 @@
 ![Image (1)](https://github.com/zaidraed01/fitness-tracker/assets/163839927/ed57a2ca-8276-4746-a8b2-d0e1bd7032a8)
 
 # Wireframe 
-![Tracker](0A8539A0-90C9-4C21-9335-106B65BB7559.png)
+
 
 # A prototype of our interfaces 
 [Fitness Tracker Application ](https://app.uizard.io/p/7fada988)
